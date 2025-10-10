@@ -1,2 +1,3 @@
 # Learning-Git
 This repo is about learning Git
+this also a repo to learnig basic commands of git....
